@@ -1,0 +1,17 @@
+replicaCount: 5
+
+image:
+  repository: draupadiii/hello-service
+  tag: v1
+  pullPolicy: Always
+
+service:
+  type: ClusterIP
+  port: 80
+
+ingress:
+  enabled: true
+  className: nginx
+  host: hello.local
+
+containerPort: 8080

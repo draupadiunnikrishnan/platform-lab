@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "dgSpecHash": "+jxi2g01T2k=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\slpc4\\source\\repos\\platform-lab\\HelloService\\HelloService.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\slpc4\\.nuget\\packages\\microsoft.aspnetcore.openapi\\9.0.6\\microsoft.aspnetcore.openapi.9.0.6.nupkg.sha512",
+    "C:\\Users\\slpc4\\.nuget\\packages\\microsoft.openapi\\1.6.17\\microsoft.openapi.1.6.17.nupkg.sha512"
+  ],
+  "logs": []
+}

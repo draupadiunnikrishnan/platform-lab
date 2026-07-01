@@ -1,0 +1,11 @@
+apiVersion: v2
+
+name: hello-service
+
+description: Hello Service Helm Chart
+
+type: application
+
+version: 1.0.0
+
+appVersion: "v1"

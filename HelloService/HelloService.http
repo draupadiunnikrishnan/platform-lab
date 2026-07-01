@@ -1,0 +1,6 @@
+@HelloService_HostAddress = http://localhost:5163
+
+GET {{HelloService_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
